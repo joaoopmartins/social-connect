@@ -1,0 +1,69 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+  'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+  sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+
+.container{
+  max-width: 90%;
+}
+
+.fs-0 {
+  font-size: 4rem;
+}
+
+.fs-7 {
+  font-size: 0.8rem;
+}
+
+textarea.form-control {
+  resize: none;
+  border: none;
+  background-color: #f0f2f5;
+}
+
+textarea.form-control:focus {
+  box-shadow: none;
+  background-color: #e9ecef;
+}
+
+
+.profile-pic {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 5px solid white;
+  margin-right: 20px;
+}
+.profile-header {
+  padding-top: 100px;
+}
+.profile-info {
+  display: flex;
+  align-items: center;
+}
+
+#pedidoIcon, #amigoIcon {
+  color: #000000;
+}
+
+#menu-amigos.active, #menu-pedidos.active,
+#menu-amigos-mobile.active, #menu-pedidos-mobile.active {
+  background-color: #f0f0f0;
+  font-weight: bold;
+  border-radius: 6px;
+}
+
+#amigoIcon.active, #pedidoIcon.active {
+  color: #0d6efd;
+}
+
+.footer {
+  width: 100%;
+  background-color: white;
+  z-index: 1000;
+}

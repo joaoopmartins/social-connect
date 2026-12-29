@@ -1,0 +1,21 @@
+{
+  "name": "social-connect-backend",
+  "version": "1.0.0",
+  "description": "Social Connect social network API",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node --env-file-if-exists=../.env src/server.js",
+    "dev": "node --watch --env-file-if-exists=../.env src/server.js",
+    "seed": "node --env-file-if-exists=../.env src/seed.js",
+    "test": "node --test"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.14.1"
+  }
+}
